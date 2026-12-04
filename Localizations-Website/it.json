@@ -15,6 +15,8 @@
     "accept": "Accetta",
     "decline": "Rifiuta",
     "success": "Operazione riuscita",
+    "error": "Errore",
+    "warning": "Avvertenza",
     "cancel": "Annulla",
     "remove": "Rimuovi",
     "go-back": "Torna indietro",
@@ -149,6 +151,7 @@
         "new-password": "Nuova password",
         "new-password-placeholder": "Inserisci una nuova password sicura",
         "confirm-password-placeholder": "Reinserisci la nuova password",
+        "password-required": "La password è obbligatoria.",
         "success": "Password modificata con successo"
       },
 
@@ -156,6 +159,18 @@
         "title": "Indirizzo email non verificato",
         "message": "Controlla la tua email per il messaggio di verifica",
         "resend": "Rinvia"
+      },
+
+      "deactivate": {
+        "title": "Disattiva account",
+        "description": "La disattivazione dell'account disabiliterà l'accesso a tutti i servizi. Questa azione è permanente e non può essere annullata.",
+        "disclaimer": "Assicurati di aver fatto backup di tutti i dati importanti prima di procedere.",
+        "password": "Password",
+        "reason": "Motivo dell'abbandono (opzionale)",
+        "reason-placeholder": "Dimmi perché te ne vai...",
+        "reason-hint": "Il tuo feedback ci aiuta a migliorare",
+        "confirm": "Disattiva account",
+        "active-subscription-warning": "Avvertenza: Hai ancora un abbonamento attivo. Si prega di annullarlo prima di disattivare l'account."
       },
 
       "subscriptions": {

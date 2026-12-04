@@ -15,6 +15,8 @@
     "accept": "Acceptera",
     "decline": "Avvisa",
     "success": "Framgång",
+    "error": "Fel",
+    "warning": "Varning",
     "cancel": "Avbryt",
     "remove": "Ta bort",
     "go-back": "Gå tillbaka",
@@ -149,6 +151,7 @@
         "new-password": "Nytt lösenord",
         "new-password-placeholder": "Ange ditt nya och starka lösenord",
         "confirm-password-placeholder": "Ange ditt nya lösenord igen",
+        "password-required": "Lösenord krävs.",
         "success": "Lösenordet ändrades framgångsrikt"
       },
 
@@ -156,6 +159,18 @@
         "title": "E-postadress inte verifierad",
         "message": "Kontrollera din e-post för verifieringsmeddelandet",
         "resend": "Skicka igen"
+      },
+
+      "deactivate": {
+        "title": "Inaktivera konto",
+        "description": "Om du inaktiverar ditt konto inaktiveras åtkomsten till alla tjänster. Denna åtgärd är permanent och kan inte ångras.",
+        "disclaimer": "Se till att du har säkerhetskopierat alla viktiga data innan du fortsätter.",
+        "password": "Lösenord",
+        "reason": "Anledning till att lämna (valfritt)",
+        "reason-placeholder": "Berätta varför du lämnar...",
+        "reason-hint": "Din feedback hjälper oss att förbättras",
+        "confirm": "Inaktivera konto",
+        "active-subscription-warning": "Varning: Du har fortfarande en aktiv prenumeration. Vänligen avbryt den innan du inaktiverar ditt konto."
       },
 
       "subscriptions": {

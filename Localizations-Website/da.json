@@ -15,6 +15,8 @@
     "accept": "Accepter",
     "decline": "Afvis",
     "success": "Succes",
+    "error": "Fejl",
+    "warning": "Advarsel",
     "cancel": "Annuller",
     "remove": "Fjern",
     "go-back": "Gå tilbage",
@@ -149,6 +151,7 @@
         "new-password": "Ny adgangskode",
         "new-password-placeholder": "Indtast din nye og stærke adgangskode",
         "confirm-password-placeholder": "Indtast din nye adgangskode igen",
+        "password-required": "Adgangskode er påkrævet.",
         "success": "Adgangskoden blev ændret succesfuldt"
       },
 
@@ -156,6 +159,18 @@
         "title": "E-mailadresse ikke bekræftet",
         "message": "Tjek venligst din e-mail for bekræftelsesbeskeden",
         "resend": "Send igen"
+      },
+
+      "deactivate": {
+        "title": "Deaktiver konto",
+        "description": "Deaktivering af din konto deaktiverer adgangen til alle tjenester. Denne handling er permanent og kan ikke fortrydes.",
+        "disclaimer": "Sørg for at du har sikkerhedskopieret alle vigtige data, før du fortsætter.",
+        "password": "Adgangskode",
+        "reason": "Grund til at forlade (valgfrit)",
+        "reason-placeholder": "Fortæl os, hvorfor du forlader...",
+        "reason-hint": "Din feedback hjælper os med at forbedres",
+        "confirm": "Deaktiver konto",
+        "active-subscription-warning": "Advarsel: Du har stadig et aktivt abonnement. Venligst annuller det før du deaktiverer din konto."
       },
 
       "subscriptions": {

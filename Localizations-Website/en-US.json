@@ -15,6 +15,8 @@
     "accept": "Accept",
     "decline": "Decline",
     "success": "Success",
+    "error": "Error",
+    "warning": "Warning",
     "cancel": "Cancel",
     "remove": "Remove",
     "go-back": "Go back",
@@ -149,6 +151,7 @@
         "new-password": "New Password",
         "new-password-placeholder": "Enter your new and strong password",
         "confirm-password-placeholder": "Enter again your new password",
+        "password-required": "Password is required.",
         "success": "Password changed successfully"
       },
 
@@ -156,6 +159,18 @@
         "title": "Email address not verified",
         "message": "Please, check your email for the verification message",
         "resend": "Resend"
+      },
+
+      "deactivate": {
+        "title": "Deactivate Account",
+        "description": "Deactivating your account will disable access to all services. This action is permanent and cannot be undone.",
+        "disclaimer": "Make sure you have backed up any important data before proceeding.",
+        "password": "Password",
+        "reason": "Reason for leaving (optional)",
+        "reason-placeholder": "Tell us why you're leaving...",
+        "reason-hint": "Your feedback helps us improve",
+        "confirm": "Deactivate Account",
+        "active-subscription-warning": "Warning: You still have an active subscription. Please cancel it before deactivating your account."
       },
 
       "subscriptions": {

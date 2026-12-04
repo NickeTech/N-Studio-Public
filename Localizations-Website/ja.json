@@ -15,6 +15,8 @@
     "accept": "承認",
     "decline": "拒否",
     "success": "成功",
+    "error": "エラー",
+    "warning": "警告",
     "cancel": "キャンセル",
     "remove": "削除",
     "go-back": "戻る",
@@ -149,6 +151,7 @@
         "new-password": "新しいパスワード",
         "new-password-placeholder": "新しい安全なパスワードを入力してください",
         "confirm-password-placeholder": "新しいパスワードを再入力してください",
+        "password-required": "パスワードが必須です。",
         "success": "パスワードが正常に変更されました"
       },
 
@@ -156,6 +159,18 @@
         "title": "メールアドレスが確認されていません",
         "message": "確認メールをご確認ください",
         "resend": "再送信"
+      },
+
+      "deactivate": {
+        "title": "アカウントを無効化",
+        "description": "アカウントを無効化すると、すべてのサービスへのアクセスが無効になります。このアクションは永続的であり、取り消すことはできません。",
+        "disclaimer": "続行する前に、すべての重要なデータをバックアップしていることを確認してください。",
+        "password": "パスワード",
+        "reason": "退職理由（オプション）",
+        "reason-placeholder": "なぜ退職するのかを教えてください...",
+        "reason-hint": "ご意見は改善の参考になります",
+        "confirm": "アカウントを無効化",
+        "active-subscription-warning": "警告：アクティブなサブスクリプションがまだあります。アカウントを無効化する前にキャンセルしてください。"
       },
 
       "subscriptions": {

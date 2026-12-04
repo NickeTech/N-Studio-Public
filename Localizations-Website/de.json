@@ -15,6 +15,8 @@
     "accept": "Akzeptieren",
     "decline": "Ablehnen",
     "success": "Erfolg",
+    "error": "Fehler",
+    "warning": "Warnung",
     "cancel": "Abbrechen",
     "remove": "Entfernen",
     "go-back": "Zurück",
@@ -148,14 +150,27 @@
         "current-password-placeholder": "Gib dein aktuelles Passwort ein",
         "new-password": "Neues Passwort",
         "new-password-placeholder": "Gib dein neues, sicheres Passwort ein",
-       "confirm-password-placeholder": "Gib dein neues Passwort erneut ein",
-         "success": "Passwort erfolgreich geändert"
+        "confirm-password-placeholder": "Gib dein neues Passwort erneut ein",
+        "password-required": "Passwort ist erforderlich.",
+        "success": "Passwort erfolgreich geändert"
       },
 
       "not-verified": {
         "title": "E-Mail-Adresse nicht verifiziert",
         "message": "Bitte überprüfe deine E-Mails auf die Verifizierungsnachricht",
         "resend": "Erneut senden"
+      },
+
+      "deactivate": {
+        "title": "Konto deaktivieren",
+        "description": "Das Deaktivieren Ihres Kontos deaktiviert den Zugriff auf alle Dienste. Diese Aktion ist dauerhaft und kann nicht rückgängig gemacht werden.",
+        "disclaimer": "Stellen Sie sicher, dass Sie alle wichtigen Daten gesichert haben, bevor Sie fortfahren.",
+        "password": "Passwort",
+        "reason": "Grund für den Ausstieg (optional)",
+        "reason-placeholder": "Sagen Sie uns, warum Sie gehen...",
+        "reason-hint": "Ihr Feedback hilft uns, uns zu verbessern",
+        "confirm": "Konto deaktivieren",
+        "active-subscription-warning": "Warnung: Sie haben noch ein aktives Abonnement. Bitte kündigen Sie es, bevor Sie Ihr Konto deaktivieren."
       },
 
       "subscriptions": {
