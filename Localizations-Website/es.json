@@ -163,15 +163,15 @@
       },
 
       "deactivate": {
-        "title": "Desactivar Cuenta",
-        "description": "Desactivar tu cuenta deshabilitará el acceso a todos los servicios. Esta acción es permanente y no se puede deshacer.",
-        "disclaimer": "Asegúrate de haber realizado una copia de seguridad de todos los datos importantes antes de continuar.",
+        "title": "Eliminar Cuenta",
+        "description": "Eliminar tu cuenta deshabilitará el acceso a todas las suscripciones.",
+        "disclaimer": "La cuenta se desactiva primero durante un mes y luego se elimina.",
         "password": "Contraseña",
         "reason": "Razón de la salida (opcional)",
         "reason-placeholder": "Cuéntanos por qué te vas...",
         "reason-hint": "Tus comentarios nos ayudan a mejorar",
-        "confirm": "Desactivar Cuenta",
-        "active-subscription-warning": "Advertencia: Aún tienes una suscripción activa. Por favor, cancélala antes de desactivar tu cuenta."
+        "confirm": "Eliminar Cuenta",
+        "active-subscription-warning": "Advertencia: Aún tienes una suscripción activa. Por favor, cancélala antes de eliminar tu cuenta."
       },
 
       "subscriptions": {

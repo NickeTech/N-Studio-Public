@@ -163,15 +163,15 @@
       },
 
       "deactivate": {
-        "title": "Désactiver le compte",
-        "description": "La désactivation de votre compte désactivera l'accès à tous les services. Cette action est permanente et ne peut pas être annulée.",
-        "disclaimer": "Assurez-vous d'avoir sauvegardé toutes les données importantes avant de continuer.",
+        "title": "Supprimer le compte",
+        "description": "La suppression de votre compte désactivera l'accès à tous les abonnements.",
+        "disclaimer": "Le compte est d'abord désactivé pendant un mois, puis supprimé.",
         "password": "Mot de passe",
         "reason": "Raison du départ (optionnel)",
         "reason-placeholder": "Dites-nous pourquoi vous partez...",
         "reason-hint": "Vos commentaires nous aident à améliorer",
-        "confirm": "Désactiver le compte",
-        "active-subscription-warning": "Avertissement : Vous avez toujours un abonnement actif. Veuillez l'annuler avant de désactiver votre compte."
+        "confirm": "Supprimer le compte",
+        "active-subscription-warning": "Avertissement : Vous avez toujours un abonnement actif. Veuillez l'annuler avant de supprimer votre compte."
       },
 
       "subscriptions": {

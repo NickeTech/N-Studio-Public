@@ -163,15 +163,15 @@
       },
 
       "deactivate": {
-        "title": "Konto deaktivieren",
-        "description": "Das Deaktivieren Ihres Kontos deaktiviert den Zugriff auf alle Dienste. Diese Aktion ist dauerhaft und kann nicht rückgängig gemacht werden.",
-        "disclaimer": "Stellen Sie sicher, dass Sie alle wichtigen Daten gesichert haben, bevor Sie fortfahren.",
+        "title": "Konto löschen",
+        "description": "Das Löschen Ihres Kontos deaktiviert den Zugriff auf alle Abonnements.",
+        "disclaimer": "Das Konto wird zunächst einen Monat lang deaktiviert und dann gelöscht.",
         "password": "Passwort",
         "reason": "Grund für den Ausstieg (optional)",
         "reason-placeholder": "Sagen Sie uns, warum Sie gehen...",
         "reason-hint": "Ihr Feedback hilft uns, uns zu verbessern",
-        "confirm": "Konto deaktivieren",
-        "active-subscription-warning": "Warnung: Sie haben noch ein aktives Abonnement. Bitte kündigen Sie es, bevor Sie Ihr Konto deaktivieren."
+        "confirm": "Konto löschen",
+        "active-subscription-warning": "Warnung: Sie haben noch ein aktives Abonnement. Bitte kündigen Sie es, bevor Sie Ihr Konto löschen."
       },
 
       "subscriptions": {

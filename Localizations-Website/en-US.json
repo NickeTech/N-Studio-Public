@@ -163,15 +163,15 @@
       },
 
       "deactivate": {
-        "title": "Deactivate Account",
-        "description": "Deactivating your account will disable access to all services. This action is permanent and cannot be undone.",
-        "disclaimer": "Make sure you have backed up any important data before proceeding.",
+        "title": "Delete Account",
+        "description": "Deleting your account will disable access to all subscriptions.",
+        "disclaimer": "The account is first deactivated for a month and later removed.",
         "password": "Password",
         "reason": "Reason for leaving (optional)",
         "reason-placeholder": "Tell us why you're leaving...",
         "reason-hint": "Your feedback helps us improve",
-        "confirm": "Deactivate Account",
-        "active-subscription-warning": "Warning: You still have an active subscription. Please cancel it before deactivating your account."
+        "confirm": "Delete Account",
+        "active-subscription-warning": "Warning: You still have an active subscription. Please cancel it before deleting your account."
       },
 
       "subscriptions": {

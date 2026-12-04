@@ -163,15 +163,15 @@
       },
 
       "deactivate": {
-        "title": "Disattiva account",
-        "description": "La disattivazione dell'account disabiliterà l'accesso a tutti i servizi. Questa azione è permanente e non può essere annullata.",
-        "disclaimer": "Assicurati di aver fatto backup di tutti i dati importanti prima di procedere.",
+        "title": "Elimina account",
+        "description": "L'eliminazione dell'account disabiliterà l'accesso a tutti gli abbonamenti.",
+        "disclaimer": "L'account viene prima disattivato per un mese e poi eliminato.",
         "password": "Password",
         "reason": "Motivo dell'abbandono (opzionale)",
         "reason-placeholder": "Dimmi perché te ne vai...",
         "reason-hint": "Il tuo feedback ci aiuta a migliorare",
-        "confirm": "Disattiva account",
-        "active-subscription-warning": "Avvertenza: Hai ancora un abbonamento attivo. Si prega di annullarlo prima di disattivare l'account."
+        "confirm": "Elimina account",
+        "active-subscription-warning": "Avvertenza: Hai ancora un abbonamento attivo. Si prega di annullarlo prima di eliminare l'account."
       },
 
       "subscriptions": {

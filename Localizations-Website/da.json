@@ -163,15 +163,15 @@
       },
 
       "deactivate": {
-        "title": "Deaktiver konto",
-        "description": "Deaktivering af din konto deaktiverer adgangen til alle tjenester. Denne handling er permanent og kan ikke fortrydes.",
-        "disclaimer": "Sørg for at du har sikkerhedskopieret alle vigtige data, før du fortsætter.",
+        "title": "Slet konto",
+        "description": "Sletning af din konto deaktiverer adgangen til alle abonnementer.",
+        "disclaimer": "Kontoen deaktiveres først i en måned og slettes derefter.",
         "password": "Adgangskode",
         "reason": "Grund til at forlade (valgfrit)",
         "reason-placeholder": "Fortæl os, hvorfor du forlader...",
         "reason-hint": "Din feedback hjælper os med at forbedres",
-        "confirm": "Deaktiver konto",
-        "active-subscription-warning": "Advarsel: Du har stadig et aktivt abonnement. Venligst annuller det før du deaktiverer din konto."
+        "confirm": "Slet konto",
+        "active-subscription-warning": "Advarsel: Du har stadig et aktivt abonnement. Venligst annuller det før du sletter din konto."
       },
 
       "subscriptions": {

@@ -163,15 +163,15 @@
       },
 
       "deactivate": {
-        "title": "Account deactiveren",
-        "description": "Het deactiveren van uw account zal de toegang tot alle services uitschakelen. Deze actie is permanent en kan niet ongedaan gemaakt worden.",
-        "disclaimer": "Zorg ervoor dat u een back-up hebt gemaakt van alle belangrijke gegevens voordat u doorgaat.",
+        "title": "Account verwijderen",
+        "description": "Het verwijderen van uw account zal de toegang tot alle abonnementen uitschakelen.",
+        "disclaimer": "Het account wordt eerst een maand gedeactiveerd en vervolgens verwijderd.",
         "password": "Wachtwoord",
         "reason": "Reden voor vertrek (optioneel)",
         "reason-placeholder": "Vertel ons waarom je weggaat...",
         "reason-hint": "Uw feedback helpt ons te verbeteren",
-        "confirm": "Account deactiveren",
-        "active-subscription-warning": "Waarschuwing: U hebt nog een actief abonnement. Annuleer dit alstublieft voordat u uw account deactiveert."
+        "confirm": "Account verwijderen",
+        "active-subscription-warning": "Waarschuwing: U hebt nog een actief abonnement. Annuleer dit alstublieft voordat u uw account verwijdert."
       },
 
       "subscriptions": {

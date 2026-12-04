@@ -163,15 +163,15 @@
       },
 
       "deactivate": {
-        "title": "Desativar Conta",
-        "description": "Desativar sua conta desabilitará o acesso a todos os serviços. Esta ação é permanente e não pode ser desfeita.",
-        "disclaimer": "Certifique-se de ter feito backup de todos os dados importantes antes de prosseguir.",
+        "title": "Deletar Conta",
+        "description": "Deletar sua conta desabilitará o acesso a todas as assinaturas.",
+        "disclaimer": "A conta é desativada primeiro por um mês e depois removida.",
         "password": "Senha",
         "reason": "Motivo da saída (opcional)",
         "reason-placeholder": "Diga-nos por que você está saindo...",
         "reason-hint": "Seus comentários nos ajudam a melhorar",
-        "confirm": "Desativar Conta",
-        "active-subscription-warning": "Aviso: Você ainda tem uma assinatura ativa. Por favor, cancele-a antes de desativar sua conta."
+        "confirm": "Deletar Conta",
+        "active-subscription-warning": "Aviso: Você ainda tem uma assinatura ativa. Por favor, cancele-a antes de deletar sua conta."
       },
 
       "subscriptions": {

@@ -163,15 +163,15 @@
       },
 
       "deactivate": {
-        "title": "Inaktivera konto",
-        "description": "Om du inaktiverar ditt konto inaktiveras åtkomsten till alla tjänster. Denna åtgärd är permanent och kan inte ångras.",
-        "disclaimer": "Se till att du har säkerhetskopierat alla viktiga data innan du fortsätter.",
+        "title": "Ta bort konto",
+        "description": "Om du tar bort ditt konto inaktiveras åtkomsten till alla prenumerationer.",
+        "disclaimer": "Kontot inaktiveras först i en månad och raderas sedan.",
         "password": "Lösenord",
         "reason": "Anledning till att lämna (valfritt)",
         "reason-placeholder": "Berätta varför du lämnar...",
         "reason-hint": "Din feedback hjälper oss att förbättras",
-        "confirm": "Inaktivera konto",
-        "active-subscription-warning": "Varning: Du har fortfarande en aktiv prenumeration. Vänligen avbryt den innan du inaktiverar ditt konto."
+        "confirm": "Ta bort konto",
+        "active-subscription-warning": "Varning: Du har fortfarande en aktiv prenumeration. Vänligen avbryt den innan du tar bort ditt konto."
       },
 
       "subscriptions": {

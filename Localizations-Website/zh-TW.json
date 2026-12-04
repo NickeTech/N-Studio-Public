@@ -163,15 +163,15 @@
       },
 
       "deactivate": {
-        "title": "停用帳戶",
-        "description": "停用你的帳戶將禁用對所有服務的訪問。此操作是永久性的，無法撤消。",
-        "disclaimer": "繼續前，請確保已備份所有重要數據。",
+        "title": "刪除帳戶",
+        "description": "刪除你的帳戶將禁用對所有訂閱的訪問。",
+        "disclaimer": "帳戶將先被停用一個月，然後被刪除。",
         "password": "密碼",
         "reason": "離開原因（可選）",
         "reason-placeholder": "告訴我們為什麼要離開...",
         "reason-hint": "您的反饋幫助我們改進",
-        "confirm": "停用帳戶",
-        "active-subscription-warning": "警告：您仍有有效訂閱。請在停用帳戶前取消訂閱。"
+        "confirm": "刪除帳戶",
+        "active-subscription-warning": "警告：您仍有有效訂閱。請在刪除帳戶前取消訂閱。"
       },
 
       "subscriptions": {
