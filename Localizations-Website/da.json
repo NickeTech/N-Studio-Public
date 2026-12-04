@@ -131,7 +131,8 @@
         "sign-out": "Log ud",
         "edit": "Rediger info",
         "change-email": "Skift e-mail",
-        "change-password": "Skift adgangskode"
+        "change-password": "Skift adgangskode",
+        "delete": "Slet konto"
       },
 
       "edit": {

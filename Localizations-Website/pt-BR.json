@@ -131,7 +131,8 @@
         "sign-out": "Sair",
         "edit": "Editar Info",
         "change-email": "Alterar E-mail",
-        "change-password": "Alterar Senha"
+        "change-password": "Alterar Senha",
+        "delete": "Deletar Conta"
       },
 
       "edit": {

@@ -131,7 +131,8 @@
         "sign-out": "Выйти",
         "edit": "Редактировать информацию",
         "change-email": "Сменить email",
-        "change-password": "Сменить пароль"
+        "change-password": "Сменить пароль",
+        "delete": "Удалить аккаунт"
       },
 
       "edit": {

@@ -131,7 +131,8 @@
         "sign-out": "Logga ut",
         "edit": "Redigera info",
         "change-email": "Byt e-post",
-        "change-password": "Byt lösenord"
+        "change-password": "Byt lösenord",
+        "delete": "Ta bort konto"
       },
 
       "edit": {

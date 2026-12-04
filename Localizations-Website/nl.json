@@ -131,7 +131,8 @@
         "sign-out": "Uitloggen",
         "edit": "Informatie bewerken",
         "change-email": "E-mail wijzigen",
-        "change-password": "Wachtwoord wijzigen"
+        "change-password": "Wachtwoord wijzigen",
+        "delete": "Account verwijderen"
       },
 
       "edit": {

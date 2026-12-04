@@ -131,7 +131,8 @@
         "sign-out": "登出",
         "edit": "编辑信息",
         "change-email": "更改邮箱",
-        "change-password": "更改密码"
+        "change-password": "更改密码",
+        "delete": "删除账户"
       },
 
       "edit": {

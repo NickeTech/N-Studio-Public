@@ -131,7 +131,8 @@
         "sign-out": "Abmelden",
         "edit": "Informationen bearbeiten",
         "change-email": "E-Mail ändern",
-        "change-password": "Passwort ändern"
+        "change-password": "Passwort ändern",
+        "delete": "Konto löschen"
       },
 
       "edit": {

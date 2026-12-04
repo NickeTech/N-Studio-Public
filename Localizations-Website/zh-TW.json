@@ -131,7 +131,8 @@
         "sign-out": "登出",
         "edit": "編輯資訊",
         "change-email": "更改電子郵件",
-        "change-password": "更改密碼"
+        "change-password": "更改密碼",
+        "delete": "刪除帳戶"
       },
 
       "edit": {

@@ -131,7 +131,8 @@
         "sign-out": "Αποσύνδεση",
         "edit": "Επεξεργασία πληροφοριών",
         "change-email": "Αλλαγή email",
-        "change-password": "Αλλαγή κωδικού"
+        "change-password": "Αλλαγή κωδικού",
+        "delete": "Διαγραφή λογαριασμού"
       },
 
       "edit": {

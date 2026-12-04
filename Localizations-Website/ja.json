@@ -131,7 +131,8 @@
         "sign-out": "サインアウト",
         "edit": "情報を編集",
         "change-email": "メールを変更",
-        "change-password": "パスワードを変更"
+        "change-password": "パスワードを変更",
+        "delete": "アカウントを削除"
       },
 
       "edit": {

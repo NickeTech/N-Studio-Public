@@ -131,7 +131,8 @@
         "sign-out": "Sign Out",
         "edit": "Edit Info",
         "change-email": "Change Email",
-        "change-password": "Change Password"
+        "change-password": "Change Password",
+        "delete": "Delete Account"
       },
 
       "edit": {
